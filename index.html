@@ -82,7 +82,7 @@
         
         if (username === "Frxnzy" && password === "1234") {
             alert("Login successful!");
-            
+            attempt_counter = 0; // reset after success
             document.getElementById("display").innerHTML = "";
             window.location.href = "notebooks.html"; //go to second page
             break; // stop loop
